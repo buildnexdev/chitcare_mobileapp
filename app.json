@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "name": "Chit Solution",
+    "slug": "chit-solution-member",
+    "scheme": "chitsolution",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/logo.png",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "image": "./assets/logo.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0b1d37"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "in.buildnexdev.chitsolution.member"
+    },
+    "android": {
+      "package": "in.buildnexdev.chitsolution.member",
+      "softwareKeyboardLayoutMode": "resize",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/logo.png",
+        "backgroundColor": "#0b1d37"
+      }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      "expo-status-bar",
+      "expo-font"
+    ],
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/logo.png"
+    }
+  }
+}
